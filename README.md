@@ -1,8 +1,8 @@
 <h1 align="center">👨‍💻👨‍🔬 Agustin Suárez @jibion</h1>
 
 <p align="center">
-  <b>Full Stack Analyst</b> since <b><!-- yrs -->16<!-- yrs --> years</b> (2010) ·
-  <b>Manager</b> of great teams for the last <b><!-- yrs_mng -->6<!-- yrs_mng --> years</b> ·
+  <b>Full Stack Analyst</b> since <b><!-- yrs -->17<!-- yrs --> years</b> (2010) ·
+  <b>Manager</b> of great teams for the last <b><!-- yrs_mng -->7<!-- yrs_mng --> years</b> ·
   Tenerife, Spain ·
   Eventbrite
 </p>
